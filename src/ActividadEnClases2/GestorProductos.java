@@ -1,3 +1,5 @@
+package ActividadEnClases2;
+
 import java.util.Scanner;
 
 public class GestorProductos {
@@ -33,7 +35,7 @@ public class GestorProductos {
                 productosExistentes[cantidadActual] = nuevoProducto;
                 cantidadActual++;
 
-                System.out.println("Producto registrado con exito.\n");
+                System.out.println("ActividadEnClases2.Producto registrado con exito.\n");
             }
         } else {
             System.out.println("No hay mas espacio en el inventario.\n");
@@ -58,7 +60,7 @@ public class GestorProductos {
 
         for (int i = 0; i < cantidadActual; i++) {
             if (productosExistentes[i].getId() == idProducto) {
-                System.out.println("Producto encontrado: ");
+                System.out.println("ActividadEnClases2.Producto encontrado: ");
                 System.out.println("ID: " + productosExistentes[i].getId() + " | Nombre: " + productosExistentes[i].getNombre() + "\n");
                 encontrado = true;
                 break;
